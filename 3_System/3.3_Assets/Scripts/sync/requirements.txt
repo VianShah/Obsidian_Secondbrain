@@ -1,0 +1,9 @@
+requests
+python-frontmatter
+python-dateutil
+google-generativeai
+python-dotenv
+beautifulsoup4
+pdfminer.six
+PyPDF2
+python-docx

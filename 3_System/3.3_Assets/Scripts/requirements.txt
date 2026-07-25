@@ -1,0 +1,6 @@
+watchdog
+PyYAML
+requests
+faster-whisper
+pdfminer.six
+PyPDF2

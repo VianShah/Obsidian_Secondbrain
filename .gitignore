@@ -1,0 +1,66 @@
+# Environment & Secrets
+.env
+*.env
+sync_state.json
+logs/
+*.log
+sync.log
+
+# Python & Cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Binaries, Audio & Video Media
+*.png
+*.PNG
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.docx
+*.xlsx
+*.csv
+*.base
+*.mp3
+*.m4a
+*.mp4
+*.wav
+*.ogg
+*.pkpass
+*.ics
+*.zip
+
+# Exclude generated/personal notes & raw files, keep structure via .gitkeep
+1_Team_Ops/**/*.md
+!1_Team_Ops/**/.gitkeep
+
+2_Business_Ops/**/*.md
+!2_Business_Ops/**/.gitkeep
+
+Company Wiki/**/*.md
+!Company Wiki/**/.gitkeep
+
+Ideas/**/*.md
+!Ideas/**/.gitkeep
+
+Inbox/*
+!Inbox/.gitkeep
+!Inbox/_processed/
+!Inbox/_processed/.gitkeep
+
+Inputs/*
+!Inputs/.gitkeep
+!Inputs/Attachments/
+!Inputs/Attachments/**/.gitkeep
+
+Reading Notes/**/*.md
+!Reading Notes/**/.gitkeep
+
+# Obsidian workspace state & plugins cache
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css

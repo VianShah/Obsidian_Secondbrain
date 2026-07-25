@@ -1,0 +1,87 @@
+PREDIXION AI
+ICP Target List & Qualification Framework
+Co-Branded Card Providers · Neobanks · Digital Lenders (STPL/BNPL)
+Prepared for GTM replication — July 2026
+1. Why This ICP Fits Predixion AI
+The three segments — co-branded card fintechs, neobanks, and digital STPL/BNPL lenders — share four structural traits that make them naturally suited to Predixion's product stack (VOIZ, KOLLECT, LEADX, AGENTX), independent of any single company's specifics:
+High-volume, low-ticket transactions: unit economics only work if servicing cost per customer stays low — the core value proposition of voice automation over human agent headcount.
+Thin-file, new-to-credit customer bases: these lenders underwrite users banks reject, which means higher delinquency rates and a structural need for early-bucket collections automation (KOLLECT's core use case).
+App-first origination with high lead volume: digital acquisition funnels generate far more leads than human sales/verification teams can qualify and convert in time — a direct LEADX fit.
+Post-2022 RBI PPI tightening pushed the sector toward bank/NBFC-partnered, compliance-first models — meaning these companies increasingly value vendors who can demonstrate audit-ready, compliant AI deployment (a Predixion differentiator following the SMFG audit work).
+This mirrors the OneCard anchor account structure: an app-first, bank-partnered credit product with a young, digitally-native, high-churn customer base and a clear cost-per-collection problem.
+2. Segment 1 — Co-Branded Card & Card-as-a-Service Fintechs
+These companies issue credit lines via bank/NBFC partnerships rather than holding a banking license themselves — meaning card issuance, KYC, collections, and customer engagement are their core operating cost centers, not their regulatory core.
+
+[TABLE START]
+
+
+
+
+
+
+
+
+[TABLE END]
+
+3. Segment 2 — Neobanks
+Consumer neobanks operate on razor-thin per-account revenue and depend on a partner bank for the regulated ledger — so support, onboarding, and cross-sell conversations are natural candidates for outsourced voice automation rather than in-house call centers.
+
+[TABLE START]
+
+
+
+
+
+
+
+[TABLE END]
+
+RazorpayX and similar business-banking platforms are excluded from the primary list — their customer base is SME finance teams, not retail borrowers, so the collections/lead-qualification fit is weaker.
+4. Segment 3 — Digital Lenders (STPL / BNPL)
+This is the segment with the clearest, most quantifiable fit: these companies run large unsecured retail loan books with structurally higher delinquency than banks, and most already operate with a lean, tech-first ops team — making AI-led collections and outbound engagement a direct cost lever rather than a nice-to-have.
+
+[TABLE START]
+
+
+
+
+
+
+
+
+
+
+
+[TABLE END]
+
+Existing Predixion clients already in this segment — mPokket, Snapmint, Aspire Finance, Brightloans, Svasti MF — are excluded from the prospect list but are useful reference cases when pitching new logos with similar risk profiles.
+5. Qualification Criteria Framework
+A weighted scoring model to rank inbound and outbound targets consistently. Score each company 1 (low) – 5 (high) on each factor, multiply by weight, and sum for a total fit score out of 100.
+
+[TABLE START]
+
+
+
+
+
+
+
+
+[TABLE END]
+
+Suggested Tiering (based on public data as of July 2026)
+
+[TABLE START]
+
+
+
+
+[TABLE END]
+
+6. Recommended Next Steps
+Lock the OneCard case study: secure logo permission and one quotable collections/engagement metric — this is the reference asset for every Tier 1/2 conversation.
+Prioritize Moneyview and KreditBee first: both are heading into public-market scrutiny (DRHP filed / IPO-track), which typically increases appetite for provable cost-efficiency and compliance-ready vendors.
+For the card segment, treat OneCard, Slice, Kiwi, and Uni Cards as a single competitive set — a single well-packaged case study and pitch deck can be reused with light customization across all four.
+Verify AUM, active user, and NPA figures directly during discovery calls — public numbers (especially for Kissht, Olyv, and super.money) are sparse or self-reported and should be treated as directional, not final.
+Segment the outbound motion: BD-led Tier 1 strategic accounts; a lighter-touch, templated outbound sequence (LEADX-style) for Tier 2/3 to keep the pipeline moving without diluting senior BD time.
+Sources: company disclosures, Tracxn, Inc42, industry press (Paisabazaar, BankBazaar, Fintech Singapore, Moneyview DRHP commentary), accessed July 2026. Figures are the latest publicly available at time of writing and should be re-verified before use in investor or board materials.

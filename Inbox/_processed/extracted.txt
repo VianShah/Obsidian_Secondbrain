@@ -1,0 +1,98 @@
+--- Predixion_GTM_Hunting_Playbook.docx ---
+PREDIXION AI — FOUNDING OFFICE
+GTM Hunting Playbook
+Account List → Signals → Use Cases → Contacts → Pitch → Outreach
+Execution handover — July 2026
+How to Use This Document
+This playbook operationalizes the ICP target list into a five-step hunting motion the founding office team can run end to end. Each section below maps to one step. Work through accounts in tier order — Tier 1 first — and do not skip the signal-verification step before drafting outreach; timing the message to a live trigger event is what separates a cold pitch from a relevant one.
+A caveat that applies throughout: named executives and role titles below are drawn from public sources (company sites, LinkedIn, Tracxn, regulatory filings) as of July 2026. Titles and reporting lines at fast-growing fintechs change often — verify each contact on LinkedIn immediately before outreach, not from this document alone.
+
+1. Hunting List — Account Shortlist
+Recap of the tiered ICP list this playbook executes against. Full sizing rationale is in the companion ICP document; this table is the working reference for the steps that follow.
+Tier 1 — Pursue Now
+Tier 2 — Active Nurture (6–12 months)
+Tier 3 accounts (Navi, StashFin, Olyv, Niyo, FamPay, Scapia, super.money, Kissht) are excluded from this execution wave — revisit once Tier 1/2 pipeline is running.
+
+2. Key Signals to Track Per Account
+A signal is a public, verifiable event that indicates a company is more likely to buy right now — not a general ICP-fit trait (that's already been scored). Signals should be re-checked weekly for Tier 1 accounts and monthly for Tier 2, and the most recent one should open the outreach message.
+Signal Categories to Monitor
+Account-Specific Signals Confirmed as of July 2026
+Re-verify each signal directly (company press releases, exchange filings, LinkedIn) before using it in an outreach message — signals from fast-moving fintechs age within weeks.
+
+3. Use Cases Relevant to These Accounts
+Each Predixion product maps to a specific operational pain point common across these segments. Lead with the use case that matches the account's strongest signal, not a generic capability list.
+Applying Use Cases to Specific Accounts
+
+4. Right People to Contact
+Four personas recur across every account in this segment. Approach order matters: for Tier 1, run a dual-track motion — a founder/CXO-level warm touch (Kamal-led, referencing the OneCard case study) in parallel with a functional-level technical/operational conversation (BD-led) with the CTO, Risk/CRO, or Collections/Ops head. The functional conversation usually closes the deal; the founder-level touch gets the meeting booked faster and de-risks procurement later.
+Persona Map
+Confirmed Named Contacts (Tier 1 Accounts)
+Where a specific name is not confirmed above, do not guess or fabricate a contact — assign a founding-office team member to verify via LinkedIn Sales Navigator or a mutual-connection warm intro before the account moves to outreach. This is explicitly flagged rather than filled in to avoid sending a message to the wrong person.
+Outreach Sequencing Logic
+Tier 1 accounts: start with the Founder/CEO via a warm path if one exists in Kamal's or Vaibhav's network (check LinkedIn 2nd-degree connections first); simultaneously open a parallel technical thread with the CTO or Risk head.
+If no warm path exists, lead with the Risk/Collections persona — they feel the pain most directly and are more likely to respond to a specific, signal-referenced cold message than a founder who receives dozens of vendor pitches weekly.
+Use the founder-level touch primarily to accelerate a meeting already in motion at the functional level, not as the sole channel — founder inboxes are the highest-noise, lowest-response channel for an unproven vendor relationship.
+For Tier 2 accounts, skip the founder track initially and run a single-threaded functional-level outreach (CTO or Risk/Collections) to conserve BD bandwidth for Tier 1.
+
+5. Building a Personalised Pitch
+Every message should follow the same four-part structure: (1) a specific, verifiable hook tied to the account's live signal — never a generic opener; (2) a one-line articulation of the pain in their language, not ours; (3) the relevant Predixion proof point (OneCard case study, SMFG audit-grade compliance work, or a specific metric once available); (4) a low-friction, specific call to action — a 15-minute call, not "let's connect."
+Message Framework
+Ready-to-Adapt Pitch Drafts — Tier 1 Accounts
+These are starting drafts for the founding office to personalize further, not final copy — swap in the verified contact name, adjust tone per channel (LinkedIn vs. email), and confirm the signal is still current before sending.
+To: Rahul Patidar, CRO — Moneyview — Moneyview
+Hi Rahul — following the DRHP filing, I imagine collections cost-efficiency and auditability are both under a sharper lens as you head toward listing. We've built AI-led outbound collections workflows for BFSI lenders (including audit-grade documentation work with SMFG India Credit) that cut cost-per-case while keeping a clean compliance trail. Given Moneyview's scale, even a small efficiency gain on the early-bucket book compounds fast. Worth a 15-minute call to see if it's relevant to where your team is focused right now?
+To: Sidharth Vish, CRO — KreditBee — KreditBee
+Hi Sidharth — noticed credit cost has been trending up (6.1% to 7.7% FY24-FY25) right as KreditBee heads toward IPO — a combination that usually puts collections efficiency squarely on the board agenda. We work with BFSI lenders on AI-led outbound collections that reduce cost-per-case in the sub-₹30K ticket segment specifically, which sounds close to where KreditBee's pressure is concentrated. Happy to share what that's looked like for a comparable book size — open to a short call?
+To: Founder/CEO — Slice (Rajan Bajaj) or verified servicing/ops lead — Slice
+Hi [Name] — congratulations on the small finance bank merger closing — that's a big step, and usually brings a new layer of servicing and compliance obligations that weren't there in the pure fintech-card model. We've helped BFSI-regulated platforms build out compliant, automated collections and customer servicing infrastructure (including audit-grade documentation for enterprise clients like SMFG India Credit). If useful, happy to share how that's applied for a similarly-scaled card book — worth 15 minutes?
+To: Anuj Rathi, Chief Product & Marketing Officer — Jupiter — Jupiter
+Hi Anuj — with Jupiter scaling both the Edge card and lending lines together, I'd imagine keeping a single, consistent servicing and collections layer across both products (rather than two parallel builds) is becoming a real question. We've built exactly that kind of unified AI voice/collections layer for other BFSI platforms running multi-product books. Would it be useful to compare notes on how that's structured — a short call next week?
+To: Co-founders (Anup Agrawal / Mohit Bedi / Siddharth Mehta) — Kiwi — Kiwi
+Hi [Name] — following the Series B, it looks like Kiwi's transaction volumes are scaling fast on what's still a lean team — usually the point where servicing and early collections either get built in-house or brought in from a partner who's already solved it. We've built this exact layer for BFSI/fintech-card platforms at comparable stages. Happy to walk through what that build-vs-buy trade-off looked like for others — worth a quick call?
+To: Anil Kumar Sinha, CTO — Fibe — Fibe
+Hi Anil — saw the DRHP filing; congratulations on reaching that milestone. Public listings tend to put a premium on collections processes that are both efficient and demonstrably auditable, especially for a high-frequency, short-tenure book like Fibe's. We've built that kind of AI-led, audit-ready collections layer for other BFSI platforms — including compliance documentation work with SMFG India Credit. Worth 15 minutes to see if there's a fit as you head into the listing process?
+
+6. Starting Outreach — Execution Plan
+A consistent, tracked cadence matters more than any single clever message. Use the sequence below per account and log every touch so no account goes cold silently.
+Recommended Cadence (per contact)
+Weekly Operating Rhythm for the Founding Office
+Monday: refresh signal tracker for all Tier 1 accounts (funding news, DRHP updates, leadership changes, RBI/regulatory news) — 30–45 min.
+Tuesday–Thursday: execute outreach touches per the cadence table above; log every send and response in the tracker.
+Friday: review response rates by persona and account; flag any Tier 1 account with zero response after touch 3 for a channel or contact change (e.g., switch from Risk to CTO, or escalate to the founder-level warm path).
+Monthly: refresh Tier 2 signal tracker and promote/demote accounts between tiers based on new triggers (e.g., a Tier 2 account filing for IPO should move to Tier 1).
+Tracking Fields (minimum viable CRM/sheet)
+Sources: company websites, LinkedIn, Tracxn, The Org, Crunchbase, Forbes India, Inc42, LiveMint, and Moneyview's DRHP commentary — accessed July 2026. Executive names, titles, and signals should be re-verified immediately before outreach as leadership and public data at these companies change frequently.
+
+--- Predixion_ICP_Target_List_2 (1).docx ---
+PREDIXION AI
+ICP Target List & Qualification Framework
+Co-Branded Card Providers · Neobanks · Digital Lenders (STPL/BNPL)
+Prepared for GTM replication — July 2026
+1. Why This ICP Fits Predixion AI
+The three segments — co-branded card fintechs, neobanks, and digital STPL/BNPL lenders — share four structural traits that make them naturally suited to Predixion's product stack (VOIZ, KOLLECT, LEADX, AGENTX), independent of any single company's specifics:
+High-volume, low-ticket transactions: unit economics only work if servicing cost per customer stays low — the core value proposition of voice automation over human agent headcount.
+Thin-file, new-to-credit customer bases: these lenders underwrite users banks reject, which means higher delinquency rates and a structural need for early-bucket collections automation (KOLLECT's core use case).
+App-first origination with high lead volume: digital acquisition funnels generate far more leads than human sales/verification teams can qualify and convert in time — a direct LEADX fit.
+Post-2022 RBI PPI tightening pushed the sector toward bank/NBFC-partnered, compliance-first models — meaning these companies increasingly value vendors who can demonstrate audit-ready, compliant AI deployment (a Predixion differentiator following the SMFG audit work).
+This mirrors the OneCard anchor account structure: an app-first, bank-partnered credit product with a young, digitally-native, high-churn customer base and a clear cost-per-collection problem.
+2. Segment 1 — Co-Branded Card & Card-as-a-Service Fintechs
+These companies issue credit lines via bank/NBFC partnerships rather than holding a banking license themselves — meaning card issuance, KYC, collections, and customer engagement are their core operating cost centers, not their regulatory core.
+3. Segment 2 — Neobanks
+Consumer neobanks operate on razor-thin per-account revenue and depend on a partner bank for the regulated ledger — so support, onboarding, and cross-sell conversations are natural candidates for outsourced voice automation rather than in-house call centers.
+RazorpayX and similar business-banking platforms are excluded from the primary list — their customer base is SME finance teams, not retail borrowers, so the collections/lead-qualification fit is weaker.
+4. Segment 3 — Digital Lenders (STPL / BNPL)
+This is the segment with the clearest, most quantifiable fit: these companies run large unsecured retail loan books with structurally higher delinquency than banks, and most already operate with a lean, tech-first ops team — making AI-led collections and outbound engagement a direct cost lever rather than a nice-to-have.
+Existing Predixion clients already in this segment — mPokket, Snapmint, Aspire Finance, Brightloans, Svasti MF — are excluded from the prospect list but are useful reference cases when pitching new logos with similar risk profiles.
+5. Qualification Criteria Framework
+A weighted scoring model to rank inbound and outbound targets consistently. Score each company 1 (low) – 5 (high) on each factor, multiply by weight, and sum for a total fit score out of 100.
+Suggested Tiering (based on public data as of July 2026)
+6. Recommended Next Steps
+Lock the OneCard case study: secure logo permission and one quotable collections/engagement metric — this is the reference asset for every Tier 1/2 conversation.
+Prioritize Moneyview and KreditBee first: both are heading into public-market scrutiny (DRHP filed / IPO-track), which typically increases appetite for provable cost-efficiency and compliance-ready vendors.
+For the card segment, treat OneCard, Slice, Kiwi, and Uni Cards as a single competitive set — a single well-packaged case study and pitch deck can be reused with light customization across all four.
+Verify AUM, active user, and NPA figures directly during discovery calls — public numbers (especially for Kissht, Olyv, and super.money) are sparse or self-reported and should be treated as directional, not final.
+Segment the outbound motion: BD-led Tier 1 strategic accounts; a lighter-touch, templated outbound sequence (LEADX-style) for Tier 2/3 to keep the pipeline moving without diluting senior BD time.
+Sources: company disclosures, Tracxn, Inc42, industry press (Paisabazaar, BankBazaar, Fintech Singapore, Moneyview DRHP commentary), accessed July 2026. Figures are the latest publicly available at time of writing and should be re-verified before use in investor or board materials.
+
+--- Predixion_Leads_Tracker.xlsx ---
+Error: `Import openpyxl` failed.  Use pip or conda to install the openpyxl package.
